@@ -8,7 +8,7 @@ pipeline {
    environment {
 	    APP_NAME = "register-app-pipeline"
             RELEASE = "1.0.0"
-            DOCKER_USER = "lohith1999"
+            DOCKER_USER = "lohith199"
             DOCKER_PASS = 'docker-hub'
             IMAGE_NAME = "${DOCKER_USER}" + "/" + "${APP_NAME}"
             IMAGE_TAG = "${RELEASE}-${BUILD_NUMBER}"
